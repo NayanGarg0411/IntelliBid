@@ -46,3 +46,20 @@ tmp/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local environments and credentials
+.env
+.env.backup
+.venv/
+.venv-mac/
+.venv312/
+node_modules/
+__pycache__/
+.cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local data and academic report
+data/real_world/
+storage/
+IntelliBid_BTech_Endterm_Capstone_Report.docx
